@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CotizaRápido 24h · Farías Digital | Web con Cotizador WhatsApp</title>
+  <meta name="description" content="Deja de perder clientes respondiendo precios uno por uno. Implementamos tu landing con cotizador interactivo en menos de 24 horas hábiles. Sin mensualidades. Gestión 100% por correo.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="logo">
+        <span class="logo-dot" aria-hidden="true"></span>
+        <strong>CotizaRápido 24h · Farías Digital</strong>
+      </div>
+      <div class="topbar-actions">
+        <a id="navDemoLink" href="./demo/" class="btn btn-outline btn-sm">Ver Demo Viva</a>
+        <a id="navEmailLink" href="#" class="btn btn-primary btn-sm">Escribir por Correo</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-wrap">
+        <div class="hero-copy">
+          <p class="tag">Cupos de lanzamiento: 5 implementaciones por semana · Pago único</p>
+          <h1>Deja de responder <em>"hola, ¿cuánto sale?"</em> uno por uno mientras el cliente le escribe a otro técnico</h1>
+          <p class="lead">
+            En menos de <strong>24 horas hábiles</strong> publicamos tu página web profesional con un cotizador interactivo de 3 pasos que filtra servicio, capacidad, comuna y urgencia antes de enviarte el pedido ordenado directo a tu WhatsApp.
+          </p>
+
+          <div class="hero-cta">
+            <a id="heroPaypalLink" href="https://paypal.me/DavidFariasCL/47.5USD" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-lg">
+              Reservar Cupo (50% Anticipo: $47,50 USD)
+            </a>
+            <a id="heroDemoLink" href="./demo/" class="btn btn-primary btn-lg">
+              Probar Demo Interactiva
+            </a>
+            <a id="heroEmailLink" href="#" class="btn btn-outline btn-lg">
+              Consultar por Gmail
+            </a>
+          </div>
+
+          <div class="hero-facts">
+            <span><strong>$89.000 CLP</strong> ($95 USD) pago único</span>
+            <span><strong>50%</strong> al iniciar ($47,50 USD vía PayPal) · <strong>50%</strong> al verla online</span>
+            <span><strong>$0</strong> mensualidades de hosting</span>
+          </div>
+        </div>
+
+        <aside class="roi-card" aria-label="Calculadora de retorno">
+          <h2>¿Cuántos trabajos necesitas para pagarla?</h2>
+          <p>Mueve la barra al valor promedio de un trabajo de tu empresa:</p>
+
+          <div class="roi-control">
+            <label for="ticketSlider">Valor promedio de 1 trabajo: <strong id="ticketValue">$120.000 CLP</strong></label>
+            <input id="ticketSlider" type="range" min="45000" max="350000" step="5000" value="120000">
+          </div>
+
+          <div class="roi-metrics">
+            <div class="roi-box">
+              <span>Inversión única</span>
+              <strong>$89.000 CLP ($95 USD)</strong>
+            </div>
+            <div class="roi-box roi-box--highlight">
+              <span>Ganancia neta con 1 solo cliente</span>
+              <strong id="netProfitValue">+$31.000 CLP</strong>
+            </div>
+          </div>
+
+          <p id="roiVerdict" class="roi-verdict">
+            Con 1 solo cliente cerrado desde tu web ya recuperaste los $89.000 CLP y ganaste $31.000 CLP extra. Del segundo cliente en adelante es 100% margen para ti.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Antes vs Después -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="tag">El problema que frena tus cierres hoy</p>
+          <h2>Por qué una web sin cotizador (o solo redes) hace perder presupuestos</h2>
+        </div>
+
+        <div class="compare-grid">
+          <div class="compare-card compare-bad">
+            <h3>Hoy (sin cotizador web)</h3>
+            <ul>
+              <li>Te escriben "precio?" sin decir comuna, cantidad de equipos ni capacidad.</li>
+              <li>Si estás en terreno y respondes 2 horas tarde, ya contrataron al primero que contestó.</li>
+              <li>El formulario de contacto tradicional da pereza en celular y la mitad lo abandona.</li>
+              <li>Repites las mismas explicaciones sobre qué incluye el servicio diez veces al día.</li>
+            </ul>
+          </div>
+
+          <div class="compare-card compare-good">
+            <h3>Con CotizaRápido 24h</h3>
+            <ul>
+              <li>El cliente calcula su rango estimado en 60 segundos desde su celular antes de hablarte.</li>
+              <li>Tu WhatsApp recibe un resumen ordenado: servicio, medida/BTU, comuna, urgencia y nombre.</li>
+              <li>Muestras tarifas transparentes, cobertura comunal y garantía desde un enlace propio rápido.</li>
+              <li>Respondes en 15 segundos solo para confirmar horario y cerrar.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qué incluye + Bonos -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="tag">Entregable completo llave en mano</p>
+          <h2>Qué obtienes por $89.000 CLP ($95 USD pago único)</h2>
+        </div>
+
+        <div class="deliverables-grid">
+          <article class="deliv-card">
+            <span class="pill">Incluido</span>
+            <h3>1. Landing Page Mobile-First</h3>
+            <p>Diseñada para abrir rápido en 4G/5G con tus servicios, rangos CLP, comunas de cobertura, proceso de trabajo y preguntas frecuentes.</p>
+          </article>
+
+          <article class="deliv-card">
+            <span class="pill">Incluido</span>
+            <h3>2. Cotizador 3 Pasos → WhatsApp</h3>
+            <p>Calcula el rango estimado en vivo según tus reglas reales y abre WhatsApp con el mensaje estructurado directo al número de tu empresa.</p>
+          </article>
+
+          <article class="deliv-card">
+            <span class="pill">Incluido</span>
+            <h3>3. Publicación HTTPS Gratis</h3>
+            <p>Subida en infraestructura gratuita sin servidores que mantener ni suscripciones mensuales. El código fuente queda en tus manos.</p>
+          </article>
+
+          <article class="deliv-card deliv-bonus">
+            <span class="pill pill-bonus">Bono 1</span>
+            <h3>3 Plantillas de Cierre WhatsApp</h3>
+            <p>Textos listos para confirmar visitas técnicas, solicitar foto de validación y rescatar cotizaciones que quedaron en visto.</p>
+          </article>
+
+          <article class="deliv-card deliv-bonus">
+            <span class="pill pill-bonus">Bono 2</span>
+            <h3>SEO Local + Open Graph</h3>
+            <p>Configuración de títulos por ciudad/rubro y vista previa limpia cuando compartas tu enlace en WhatsApp o Instagram.</p>
+          </article>
+
+          <article class="deliv-card deliv-bonus">
+            <span class="pill pill-bonus">Bono 3</span>
+            <h3>Guía para tu Dominio .cl</h3>
+            <p>Instrucciones de 1 página para conectar tu dominio propio en NIC Chile cuando quieras, sin pagar mantención mensual.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Precio, Garantía y Proceso -->
+    <section class="section">
+      <div class="container pricing-grid">
+        <div class="pricing-card">
+          <p class="tag">Precio de lanzamiento</p>
+          <div class="price-row">
+            <span class="price-old">$160.000 CLP</span>
+            <strong class="price-now">$89.000 CLP</strong>
+          </div>
+          <p class="price-sub">$95 USD total vía PayPal · Pago único sin mensualidades</p>
+
+          <ul class="check-list">
+            <li><strong>50% para iniciar ($47,50 USD / ~$44.500 CLP):</strong> pagas directo en PayPal y respondes al correo <code>menteysistema.media@gmail.com</code> con tus datos.</li>
+            <li><strong>50% al finalizar ($47,50 USD / ~$44.500 CLP):</strong> se paga únicamente cuando pruebas tu web publicada online en tu celular.</li>
+            <li>Entrega en <strong>menos de 24 horas hábiles</strong> tras recibir tus datos básicos.</li>
+          </ul>
+
+          <div class="guarantee-box">
+            <strong>Garantía de entrega en 24h:</strong>
+            <span>Si recibimos tus datos básicos (nombre, servicios, tarifas base, comunas y número de atención) y en 24 horas hábiles no está online funcionando en móvil, te devolvemos el 100% del anticipo vía PayPal.</span>
+          </div>
+
+          <a id="pricingPaypalLink" href="https://paypal.me/DavidFariasCL/47.5USD" target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-block btn-lg">
+            Pagar 50% Anticipo en PayPal ($47,50 USD)
+          </a>
+        </div>
+
+        <div class="steps-card">
+          <p class="tag">Cero pérdida de tiempo para ti</p>
+          <h2>Cómo lo hacemos en 3 pasos (100% por correo)</h2>
+          <ol class="steps-list">
+            <li>
+              <strong>1. Pruebas la demo con tu nombre</strong>
+              <p>Antes de pagar nada, revisas la web demo funcionando con el nombre de tu empresa y tu número destino.</p>
+            </li>
+            <li>
+              <strong>2. Pagas el anticipo y nos envías 4 datos por correo</strong>
+              <p>Tras abonar los $47,50 USD en PayPal, nos escribes a <code>menteysistema.media@gmail.com</code> con tus servicios, rangos de precio, comunas y WhatsApp de destino.</p>
+            </li>
+            <li>
+              <strong>3. Publicamos en 24h hábiles</strong>
+              <p>Te enviamos tu enlace HTTPS activo al correo, pruebas el cotizador en tu teléfono y recién ahí cancelas el 50% restante.</p>
+            </li>
+          </ol>
+
+          <div class="mini-cta">
+            <a id="stepsDemoLink" href="./demo/" class="btn btn-outline">
+              Abrir Demo del Cotizador
+            </a>
+            <a id="stepsEmailLink" href="#" class="btn btn-primary">
+              Escribir a David Farías
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span id="footerBrand">David Farías · CotizaRápido 24h (Farías Digital) — menteysistema.media@gmail.com</span>
+      <a id="footerEmailLink" href="#">Contacto por Correo</a>
+    </div>
+  </footer>
+
+  <script src="offer.js"></script>
+</body>
+</html>
